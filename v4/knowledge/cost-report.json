@@ -1,214 +1,382 @@
 {
-  "generated_at": "2026-12-17T05:02:17.623Z",
-  "total_cost_yuan": 0.12352499999999998,
-  "total_prompt_tokens": 62231,
-  "total_completion_tokens": 30647,
-  "call_count": 101,
+  "generated_at": "2026-12-18T04:27:11.167Z",
+  "total_cost_yuan": 0.13055899999999998,
+  "total_prompt_tokens": 66627,
+  "total_completion_tokens": 31966,
+  "call_count": 106,
   "budget_yuan": 1,
-  "usage_ratio": 0.12352499999999998,
+  "usage_ratio": 0.13055899999999998,
   "records": [
     {
-      "timestamp": "2026-12-17T04:58:48.579Z",
+      "timestamp": "2026-12-18T04:24:07.165Z",
       "node_name": "analyze",
       "prompt_tokens": 87,
-      "completion_tokens": 226,
-      "cost_yuan": 0.000539,
+      "completion_tokens": 273,
+      "cost_yuan": 0.000633,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:58:50.092Z",
+      "timestamp": "2026-12-18T04:24:08.495Z",
       "node_name": "analyze",
       "prompt_tokens": 113,
-      "completion_tokens": 232,
-      "cost_yuan": 0.000577,
+      "completion_tokens": 229,
+      "cost_yuan": 0.000571,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:58:51.366Z",
+      "timestamp": "2026-12-18T04:24:09.932Z",
       "node_name": "analyze",
       "prompt_tokens": 108,
-      "completion_tokens": 206,
+      "completion_tokens": 223,
+      "cost_yuan": 0.000554,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:11.717Z",
+      "node_name": "analyze",
+      "prompt_tokens": 126,
+      "completion_tokens": 187,
+      "cost_yuan": 0.0005,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:13.773Z",
+      "node_name": "analyze",
+      "prompt_tokens": 86,
+      "completion_tokens": 238,
+      "cost_yuan": 0.000562,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:15.478Z",
+      "node_name": "analyze",
+      "prompt_tokens": 106,
+      "completion_tokens": 227,
+      "cost_yuan": 0.00056,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:16.848Z",
+      "node_name": "analyze",
+      "prompt_tokens": 101,
+      "completion_tokens": 237,
+      "cost_yuan": 0.000575,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:18.785Z",
+      "node_name": "analyze",
+      "prompt_tokens": 112,
+      "completion_tokens": 204,
       "cost_yuan": 0.00052,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:58:52.671Z",
-      "node_name": "analyze",
-      "prompt_tokens": 126,
-      "completion_tokens": 235,
-      "cost_yuan": 0.000596,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:58:54.445Z",
-      "node_name": "analyze",
-      "prompt_tokens": 86,
-      "completion_tokens": 241,
-      "cost_yuan": 0.000568,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:58:55.717Z",
-      "node_name": "analyze",
-      "prompt_tokens": 106,
-      "completion_tokens": 221,
-      "cost_yuan": 0.000548,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:58:57.633Z",
-      "node_name": "analyze",
-      "prompt_tokens": 101,
-      "completion_tokens": 221,
-      "cost_yuan": 0.000543,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:58:59.719Z",
-      "node_name": "analyze",
-      "prompt_tokens": 112,
-      "completion_tokens": 225,
-      "cost_yuan": 0.000562,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:01.298Z",
+      "timestamp": "2026-12-18T04:24:20.129Z",
       "node_name": "analyze",
       "prompt_tokens": 109,
-      "completion_tokens": 244,
-      "cost_yuan": 0.000597,
+      "completion_tokens": 219,
+      "cost_yuan": 0.000547,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:03.530Z",
+      "timestamp": "2026-12-18T04:24:22.338Z",
       "node_name": "analyze",
       "prompt_tokens": 92,
-      "completion_tokens": 241,
-      "cost_yuan": 0.000574,
+      "completion_tokens": 239,
+      "cost_yuan": 0.00057,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:04.891Z",
+      "timestamp": "2026-12-18T04:24:25.353Z",
+      "node_name": "analyze",
+      "prompt_tokens": 321,
+      "completion_tokens": 292,
+      "cost_yuan": 0.000905,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:26.822Z",
+      "node_name": "analyze",
+      "prompt_tokens": 135,
+      "completion_tokens": 208,
+      "cost_yuan": 0.000551,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:28.522Z",
+      "node_name": "analyze",
+      "prompt_tokens": 123,
+      "completion_tokens": 240,
+      "cost_yuan": 0.000603,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:29.905Z",
+      "node_name": "analyze",
+      "prompt_tokens": 160,
+      "completion_tokens": 203,
+      "cost_yuan": 0.000566,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:31.325Z",
+      "node_name": "analyze",
+      "prompt_tokens": 151,
+      "completion_tokens": 214,
+      "cost_yuan": 0.000579,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:32.474Z",
+      "node_name": "analyze",
+      "prompt_tokens": 109,
+      "completion_tokens": 170,
+      "cost_yuan": 0.000449,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:33.702Z",
       "node_name": "analyze",
       "prompt_tokens": 248,
-      "completion_tokens": 261,
-      "cost_yuan": 0.00077,
+      "completion_tokens": 239,
+      "cost_yuan": 0.000726,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:06.100Z",
+      "timestamp": "2026-12-18T04:24:34.947Z",
       "node_name": "analyze",
       "prompt_tokens": 211,
-      "completion_tokens": 208,
-      "cost_yuan": 0.000627,
+      "completion_tokens": 211,
+      "cost_yuan": 0.000633,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:07.221Z",
+      "timestamp": "2026-12-18T04:24:36.467Z",
       "node_name": "analyze",
-      "prompt_tokens": 181,
-      "completion_tokens": 155,
-      "cost_yuan": 0.000491,
+      "prompt_tokens": 264,
+      "completion_tokens": 236,
+      "cost_yuan": 0.000736,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:09.539Z",
+      "timestamp": "2026-12-18T04:24:37.726Z",
       "node_name": "analyze",
-      "prompt_tokens": 263,
-      "completion_tokens": 269,
-      "cost_yuan": 0.000801,
+      "prompt_tokens": 273,
+      "completion_tokens": 211,
+      "cost_yuan": 0.000695,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:10.866Z",
+      "timestamp": "2026-12-18T04:24:39.724Z",
       "node_name": "analyze",
-      "prompt_tokens": 258,
-      "completion_tokens": 233,
-      "cost_yuan": 0.000724,
+      "prompt_tokens": 269,
+      "completion_tokens": 231,
+      "cost_yuan": 0.000731,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:12.475Z",
+      "timestamp": "2026-12-18T04:24:41.933Z",
       "node_name": "analyze",
-      "prompt_tokens": 302,
-      "completion_tokens": 290,
-      "cost_yuan": 0.000882,
+      "prompt_tokens": 106,
+      "completion_tokens": 205,
+      "cost_yuan": 0.000516,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:13.525Z",
+      "timestamp": "2026-12-18T04:24:43.093Z",
+      "node_name": "analyze",
+      "prompt_tokens": 115,
+      "completion_tokens": 183,
+      "cost_yuan": 0.000481,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:44.318Z",
       "node_name": "analyze",
       "prompt_tokens": 111,
-      "completion_tokens": 170,
-      "cost_yuan": 0.000451,
+      "completion_tokens": 180,
+      "cost_yuan": 0.000471,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:14.769Z",
+      "timestamp": "2026-12-18T04:24:45.473Z",
       "node_name": "analyze",
-      "prompt_tokens": 112,
-      "completion_tokens": 195,
-      "cost_yuan": 0.000502,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:16.165Z",
-      "node_name": "analyze",
-      "prompt_tokens": 114,
-      "completion_tokens": 211,
-      "cost_yuan": 0.000536,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:17.454Z",
-      "node_name": "analyze",
-      "prompt_tokens": 145,
-      "completion_tokens": 195,
-      "cost_yuan": 0.000535,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:18.778Z",
-      "node_name": "analyze",
-      "prompt_tokens": 146,
-      "completion_tokens": 208,
-      "cost_yuan": 0.000562,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:20.840Z",
-      "node_name": "analyze",
-      "prompt_tokens": 148,
-      "completion_tokens": 192,
+      "prompt_tokens": 154,
+      "completion_tokens": 189,
       "cost_yuan": 0.000532,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:21.869Z",
+      "timestamp": "2026-12-18T04:24:47.050Z",
       "node_name": "analyze",
-      "prompt_tokens": 82,
-      "completion_tokens": 159,
-      "cost_yuan": 0.0004,
+      "prompt_tokens": 165,
+      "completion_tokens": 237,
+      "cost_yuan": 0.000639,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:23.225Z",
+      "timestamp": "2026-12-18T04:24:48.414Z",
+      "node_name": "analyze",
+      "prompt_tokens": 150,
+      "completion_tokens": 195,
+      "cost_yuan": 0.00054,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:50.004Z",
+      "node_name": "analyze",
+      "prompt_tokens": 93,
+      "completion_tokens": 253,
+      "cost_yuan": 0.000599,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:51.341Z",
       "node_name": "analyze",
       "prompt_tokens": 91,
-      "completion_tokens": 224,
-      "cost_yuan": 0.000539,
+      "completion_tokens": 244,
+      "cost_yuan": 0.000579,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:24.481Z",
+      "timestamp": "2026-12-18T04:24:53.124Z",
+      "node_name": "analyze",
+      "prompt_tokens": 95,
+      "completion_tokens": 310,
+      "cost_yuan": 0.000715,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:54.657Z",
+      "node_name": "analyze",
+      "prompt_tokens": 88,
+      "completion_tokens": 198,
+      "cost_yuan": 0.000484,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:56.029Z",
+      "node_name": "analyze",
+      "prompt_tokens": 88,
+      "completion_tokens": 219,
+      "cost_yuan": 0.000526,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:57.177Z",
+      "node_name": "analyze",
+      "prompt_tokens": 171,
+      "completion_tokens": 166,
+      "cost_yuan": 0.000503,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:24:58.681Z",
+      "node_name": "analyze",
+      "prompt_tokens": 159,
+      "completion_tokens": 205,
+      "cost_yuan": 0.000569,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:00.069Z",
+      "node_name": "analyze",
+      "prompt_tokens": 159,
+      "completion_tokens": 229,
+      "cost_yuan": 0.000617,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:01.154Z",
+      "node_name": "analyze",
+      "prompt_tokens": 166,
+      "completion_tokens": 196,
+      "cost_yuan": 0.000558,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:02.834Z",
+      "node_name": "analyze",
+      "prompt_tokens": 206,
+      "completion_tokens": 212,
+      "cost_yuan": 0.00063,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:04.403Z",
+      "node_name": "analyze",
+      "prompt_tokens": 446,
+      "completion_tokens": 289,
+      "cost_yuan": 0.001024,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:05.684Z",
+      "node_name": "analyze",
+      "prompt_tokens": 124,
+      "completion_tokens": 200,
+      "cost_yuan": 0.000524,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:07.095Z",
+      "node_name": "analyze",
+      "prompt_tokens": 110,
+      "completion_tokens": 265,
+      "cost_yuan": 0.00064,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:08.203Z",
       "node_name": "analyze",
       "prompt_tokens": 97,
-      "completion_tokens": 211,
-      "cost_yuan": 0.000519,
+      "completion_tokens": 157,
+      "cost_yuan": 0.000411,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:25.981Z",
+      "timestamp": "2026-12-18T04:25:09.916Z",
+      "node_name": "analyze",
+      "prompt_tokens": 116,
+      "completion_tokens": 177,
+      "cost_yuan": 0.00047,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:12.142Z",
+      "node_name": "analyze",
+      "prompt_tokens": 142,
+      "completion_tokens": 235,
+      "cost_yuan": 0.000612,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:13.668Z",
+      "node_name": "analyze",
+      "prompt_tokens": 102,
+      "completion_tokens": 234,
+      "cost_yuan": 0.00057,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:15.321Z",
+      "node_name": "analyze",
+      "prompt_tokens": 108,
+      "completion_tokens": 257,
+      "cost_yuan": 0.000622,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:17.612Z",
+      "node_name": "analyze",
+      "prompt_tokens": 98,
+      "completion_tokens": 236,
+      "cost_yuan": 0.00057,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:19.111Z",
       "node_name": "analyze",
       "prompt_tokens": 95,
       "completion_tokens": 235,
@@ -216,519 +384,391 @@
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:28.165Z",
+      "timestamp": "2026-12-18T04:25:20.572Z",
       "node_name": "analyze",
-      "prompt_tokens": 87,
-      "completion_tokens": 207,
-      "cost_yuan": 0.000501,
+      "prompt_tokens": 117,
+      "completion_tokens": 180,
+      "cost_yuan": 0.000477,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:29.426Z",
+      "timestamp": "2026-12-18T04:25:22.130Z",
       "node_name": "analyze",
-      "prompt_tokens": 153,
-      "completion_tokens": 168,
-      "cost_yuan": 0.000489,
+      "prompt_tokens": 635,
+      "completion_tokens": 273,
+      "cost_yuan": 0.001181,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:31.500Z",
-      "node_name": "analyze",
-      "prompt_tokens": 156,
-      "completion_tokens": 203,
-      "cost_yuan": 0.000562,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:32.741Z",
-      "node_name": "analyze",
-      "prompt_tokens": 159,
-      "completion_tokens": 199,
-      "cost_yuan": 0.000557,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:34.674Z",
-      "node_name": "analyze",
-      "prompt_tokens": 166,
-      "completion_tokens": 237,
-      "cost_yuan": 0.00064,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:35.695Z",
-      "node_name": "analyze",
-      "prompt_tokens": 206,
-      "completion_tokens": 202,
-      "cost_yuan": 0.00061,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:37.714Z",
-      "node_name": "analyze",
-      "prompt_tokens": 139,
-      "completion_tokens": 208,
-      "cost_yuan": 0.000555,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:39.378Z",
-      "node_name": "analyze",
-      "prompt_tokens": 162,
-      "completion_tokens": 167,
-      "cost_yuan": 0.000496,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:40.726Z",
-      "node_name": "analyze",
-      "prompt_tokens": 110,
-      "completion_tokens": 239,
-      "cost_yuan": 0.000588,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:42.675Z",
-      "node_name": "analyze",
-      "prompt_tokens": 97,
-      "completion_tokens": 175,
-      "cost_yuan": 0.000447,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:43.944Z",
-      "node_name": "analyze",
-      "prompt_tokens": 142,
-      "completion_tokens": 208,
-      "cost_yuan": 0.000558,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:45.298Z",
-      "node_name": "analyze",
-      "prompt_tokens": 132,
-      "completion_tokens": 244,
-      "cost_yuan": 0.00062,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:46.390Z",
-      "node_name": "analyze",
-      "prompt_tokens": 118,
-      "completion_tokens": 178,
-      "cost_yuan": 0.000474,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:47.708Z",
-      "node_name": "analyze",
-      "prompt_tokens": 106,
-      "completion_tokens": 203,
-      "cost_yuan": 0.000512,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:50.091Z",
-      "node_name": "analyze",
-      "prompt_tokens": 96,
-      "completion_tokens": 246,
-      "cost_yuan": 0.000588,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:51.473Z",
+      "timestamp": "2026-12-18T04:25:23.385Z",
       "node_name": "analyze",
       "prompt_tokens": 89,
-      "completion_tokens": 224,
-      "cost_yuan": 0.000537,
+      "completion_tokens": 194,
+      "cost_yuan": 0.000477,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:54.011Z",
-      "node_name": "analyze",
-      "prompt_tokens": 121,
-      "completion_tokens": 216,
-      "cost_yuan": 0.000553,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:56.362Z",
-      "node_name": "analyze",
-      "prompt_tokens": 110,
-      "completion_tokens": 259,
-      "cost_yuan": 0.000628,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T04:59:58.043Z",
+      "timestamp": "2026-12-18T04:25:24.578Z",
       "node_name": "analyze",
       "prompt_tokens": 92,
-      "completion_tokens": 246,
-      "cost_yuan": 0.000584,
+      "completion_tokens": 184,
+      "cost_yuan": 0.00046,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T04:59:59.656Z",
-      "node_name": "analyze",
-      "prompt_tokens": 93,
-      "completion_tokens": 275,
-      "cost_yuan": 0.000643,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:00.852Z",
+      "timestamp": "2026-12-18T04:25:25.946Z",
       "node_name": "analyze",
       "prompt_tokens": 167,
-      "completion_tokens": 164,
-      "cost_yuan": 0.000495,
+      "completion_tokens": 205,
+      "cost_yuan": 0.000577,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:00:02.447Z",
+      "timestamp": "2026-12-18T04:25:26.929Z",
       "node_name": "analyze",
       "prompt_tokens": 153,
-      "completion_tokens": 183,
-      "cost_yuan": 0.000519,
+      "completion_tokens": 162,
+      "cost_yuan": 0.000477,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:00:03.513Z",
+      "timestamp": "2026-12-18T04:25:27.971Z",
       "node_name": "analyze",
-      "prompt_tokens": 119,
-      "completion_tokens": 165,
-      "cost_yuan": 0.000449,
+      "prompt_tokens": 110,
+      "completion_tokens": 152,
+      "cost_yuan": 0.000414,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:00:05.853Z",
-      "node_name": "analyze",
-      "prompt_tokens": 106,
-      "completion_tokens": 211,
-      "cost_yuan": 0.000528,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:08.382Z",
-      "node_name": "analyze",
-      "prompt_tokens": 101,
-      "completion_tokens": 253,
-      "cost_yuan": 0.000607,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:10.560Z",
-      "node_name": "analyze",
-      "prompt_tokens": 98,
-      "completion_tokens": 215,
-      "cost_yuan": 0.000528,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:12.692Z",
-      "node_name": "analyze",
-      "prompt_tokens": 101,
-      "completion_tokens": 211,
-      "cost_yuan": 0.000523,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:14.526Z",
-      "node_name": "analyze",
-      "prompt_tokens": 99,
-      "completion_tokens": 237,
-      "cost_yuan": 0.000573,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:16.684Z",
-      "node_name": "analyze",
-      "prompt_tokens": 99,
-      "completion_tokens": 256,
-      "cost_yuan": 0.000611,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:18.219Z",
-      "node_name": "analyze",
-      "prompt_tokens": 89,
-      "completion_tokens": 210,
-      "cost_yuan": 0.000509,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:19.488Z",
-      "node_name": "analyze",
-      "prompt_tokens": 127,
-      "completion_tokens": 193,
-      "cost_yuan": 0.000513,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:20.783Z",
-      "node_name": "analyze",
-      "prompt_tokens": 161,
-      "completion_tokens": 231,
-      "cost_yuan": 0.000623,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:22.022Z",
-      "node_name": "analyze",
-      "prompt_tokens": 131,
-      "completion_tokens": 177,
-      "cost_yuan": 0.000485,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:23.572Z",
-      "node_name": "analyze",
-      "prompt_tokens": 90,
-      "completion_tokens": 193,
-      "cost_yuan": 0.000476,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:25.070Z",
-      "node_name": "analyze",
-      "prompt_tokens": 92,
-      "completion_tokens": 200,
-      "cost_yuan": 0.000492,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:26.449Z",
-      "node_name": "analyze",
-      "prompt_tokens": 162,
-      "completion_tokens": 260,
-      "cost_yuan": 0.000682,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:28.296Z",
-      "node_name": "analyze",
-      "prompt_tokens": 131,
-      "completion_tokens": 200,
-      "cost_yuan": 0.000531,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:30.058Z",
-      "node_name": "analyze",
-      "prompt_tokens": 115,
-      "completion_tokens": 155,
-      "cost_yuan": 0.000425,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:31.607Z",
-      "node_name": "analyze",
-      "prompt_tokens": 100,
-      "completion_tokens": 247,
-      "cost_yuan": 0.000594,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:32.743Z",
-      "node_name": "analyze",
-      "prompt_tokens": 100,
-      "completion_tokens": 167,
-      "cost_yuan": 0.000434,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:34.724Z",
-      "node_name": "analyze",
-      "prompt_tokens": 104,
-      "completion_tokens": 195,
-      "cost_yuan": 0.000494,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:36.789Z",
+      "timestamp": "2026-12-18T04:25:29.431Z",
       "node_name": "analyze",
       "prompt_tokens": 103,
-      "completion_tokens": 207,
-      "cost_yuan": 0.000517,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:37.956Z",
-      "node_name": "analyze",
-      "prompt_tokens": 113,
-      "completion_tokens": 183,
-      "cost_yuan": 0.000479,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:39.479Z",
-      "node_name": "analyze",
-      "prompt_tokens": 91,
-      "completion_tokens": 215,
-      "cost_yuan": 0.000521,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:42.429Z",
-      "node_name": "analyze",
-      "prompt_tokens": 89,
-      "completion_tokens": 256,
-      "cost_yuan": 0.000601,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:43.976Z",
-      "node_name": "analyze",
-      "prompt_tokens": 106,
-      "completion_tokens": 212,
-      "cost_yuan": 0.00053,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:45.608Z",
-      "node_name": "analyze",
-      "prompt_tokens": 108,
-      "completion_tokens": 260,
-      "cost_yuan": 0.000628,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:46.664Z",
-      "node_name": "analyze",
-      "prompt_tokens": 119,
-      "completion_tokens": 169,
-      "cost_yuan": 0.000457,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:48.419Z",
-      "node_name": "analyze",
-      "prompt_tokens": 91,
-      "completion_tokens": 227,
-      "cost_yuan": 0.000545,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:49.935Z",
-      "node_name": "analyze",
-      "prompt_tokens": 101,
-      "completion_tokens": 194,
-      "cost_yuan": 0.000489,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:52.484Z",
-      "node_name": "analyze",
-      "prompt_tokens": 99,
-      "completion_tokens": 248,
-      "cost_yuan": 0.000595,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:53.783Z",
-      "node_name": "analyze",
-      "prompt_tokens": 102,
-      "completion_tokens": 191,
-      "cost_yuan": 0.000484,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:55.395Z",
-      "node_name": "analyze",
-      "prompt_tokens": 96,
-      "completion_tokens": 230,
-      "cost_yuan": 0.000556,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:56.841Z",
-      "node_name": "analyze",
-      "prompt_tokens": 121,
-      "completion_tokens": 247,
-      "cost_yuan": 0.000615,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:00:58.306Z",
-      "node_name": "analyze",
-      "prompt_tokens": 90,
-      "completion_tokens": 198,
-      "cost_yuan": 0.000486,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:01:00.510Z",
-      "node_name": "analyze",
-      "prompt_tokens": 125,
-      "completion_tokens": 219,
-      "cost_yuan": 0.000563,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:01:02.197Z",
-      "node_name": "analyze",
-      "prompt_tokens": 96,
-      "completion_tokens": 246,
-      "cost_yuan": 0.000588,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:01:04.163Z",
-      "node_name": "analyze",
-      "prompt_tokens": 174,
-      "completion_tokens": 239,
-      "cost_yuan": 0.000652,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:01:05.488Z",
-      "node_name": "analyze",
-      "prompt_tokens": 324,
-      "completion_tokens": 245,
-      "cost_yuan": 0.000814,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:01:07.776Z",
-      "node_name": "analyze",
-      "prompt_tokens": 149,
-      "completion_tokens": 229,
-      "cost_yuan": 0.000607,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:01:09.838Z",
-      "node_name": "analyze",
-      "prompt_tokens": 168,
-      "completion_tokens": 236,
-      "cost_yuan": 0.00064,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:01:11.453Z",
-      "node_name": "analyze",
-      "prompt_tokens": 204,
-      "completion_tokens": 270,
-      "cost_yuan": 0.000744,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:01:12.886Z",
-      "node_name": "analyze",
-      "prompt_tokens": 89,
-      "completion_tokens": 240,
+      "completion_tokens": 233,
       "cost_yuan": 0.000569,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:01:15.285Z",
+      "timestamp": "2026-12-18T04:25:30.707Z",
       "node_name": "analyze",
-      "prompt_tokens": 94,
-      "completion_tokens": 222,
-      "cost_yuan": 0.000538,
+      "prompt_tokens": 93,
+      "completion_tokens": 209,
+      "cost_yuan": 0.000511,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:01:17.014Z",
+      "timestamp": "2026-12-18T04:25:32.386Z",
+      "node_name": "analyze",
+      "prompt_tokens": 101,
+      "completion_tokens": 257,
+      "cost_yuan": 0.000615,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:34.330Z",
+      "node_name": "analyze",
+      "prompt_tokens": 99,
+      "completion_tokens": 175,
+      "cost_yuan": 0.000449,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:35.964Z",
+      "node_name": "analyze",
+      "prompt_tokens": 104,
+      "completion_tokens": 197,
+      "cost_yuan": 0.000498,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:37.256Z",
+      "node_name": "analyze",
+      "prompt_tokens": 93,
+      "completion_tokens": 200,
+      "cost_yuan": 0.000493,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:38.384Z",
+      "node_name": "analyze",
+      "prompt_tokens": 99,
+      "completion_tokens": 178,
+      "cost_yuan": 0.000455,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:39.531Z",
+      "node_name": "analyze",
+      "prompt_tokens": 127,
+      "completion_tokens": 192,
+      "cost_yuan": 0.000511,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:41.182Z",
+      "node_name": "analyze",
+      "prompt_tokens": 156,
+      "completion_tokens": 173,
+      "cost_yuan": 0.000502,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:42.434Z",
+      "node_name": "analyze",
+      "prompt_tokens": 161,
+      "completion_tokens": 212,
+      "cost_yuan": 0.000585,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:44.232Z",
+      "node_name": "analyze",
+      "prompt_tokens": 90,
+      "completion_tokens": 203,
+      "cost_yuan": 0.000496,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:45.678Z",
+      "node_name": "analyze",
+      "prompt_tokens": 92,
+      "completion_tokens": 221,
+      "cost_yuan": 0.000534,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:47.161Z",
+      "node_name": "analyze",
+      "prompt_tokens": 162,
+      "completion_tokens": 241,
+      "cost_yuan": 0.000644,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:48.414Z",
+      "node_name": "analyze",
+      "prompt_tokens": 131,
+      "completion_tokens": 215,
+      "cost_yuan": 0.000561,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:49.672Z",
+      "node_name": "analyze",
+      "prompt_tokens": 115,
+      "completion_tokens": 204,
+      "cost_yuan": 0.000523,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:51.058Z",
+      "node_name": "analyze",
+      "prompt_tokens": 100,
+      "completion_tokens": 204,
+      "cost_yuan": 0.000508,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:52.461Z",
+      "node_name": "analyze",
+      "prompt_tokens": 100,
+      "completion_tokens": 201,
+      "cost_yuan": 0.000502,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:53.798Z",
+      "node_name": "analyze",
+      "prompt_tokens": 104,
+      "completion_tokens": 218,
+      "cost_yuan": 0.00054,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:55.106Z",
+      "node_name": "analyze",
+      "prompt_tokens": 103,
+      "completion_tokens": 209,
+      "cost_yuan": 0.000521,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:57.480Z",
+      "node_name": "analyze",
+      "prompt_tokens": 113,
+      "completion_tokens": 257,
+      "cost_yuan": 0.000627,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:25:58.994Z",
+      "node_name": "analyze",
+      "prompt_tokens": 91,
+      "completion_tokens": 217,
+      "cost_yuan": 0.000525,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:00.366Z",
+      "node_name": "analyze",
+      "prompt_tokens": 89,
+      "completion_tokens": 212,
+      "cost_yuan": 0.000513,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:01.728Z",
+      "node_name": "analyze",
+      "prompt_tokens": 106,
+      "completion_tokens": 234,
+      "cost_yuan": 0.000574,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:03.113Z",
+      "node_name": "analyze",
+      "prompt_tokens": 108,
+      "completion_tokens": 224,
+      "cost_yuan": 0.000556,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:04.495Z",
+      "node_name": "analyze",
+      "prompt_tokens": 119,
+      "completion_tokens": 232,
+      "cost_yuan": 0.000583,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:05.771Z",
+      "node_name": "analyze",
+      "prompt_tokens": 91,
+      "completion_tokens": 183,
+      "cost_yuan": 0.000457,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:07.406Z",
+      "node_name": "analyze",
+      "prompt_tokens": 101,
+      "completion_tokens": 213,
+      "cost_yuan": 0.000527,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:08.710Z",
+      "node_name": "analyze",
+      "prompt_tokens": 99,
+      "completion_tokens": 206,
+      "cost_yuan": 0.000511,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:10.068Z",
+      "node_name": "analyze",
+      "prompt_tokens": 102,
+      "completion_tokens": 202,
+      "cost_yuan": 0.000506,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:11.602Z",
+      "node_name": "analyze",
+      "prompt_tokens": 96,
+      "completion_tokens": 226,
+      "cost_yuan": 0.000548,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:12.962Z",
+      "node_name": "analyze",
+      "prompt_tokens": 121,
+      "completion_tokens": 210,
+      "cost_yuan": 0.000541,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:14.813Z",
+      "node_name": "analyze",
+      "prompt_tokens": 90,
+      "completion_tokens": 182,
+      "cost_yuan": 0.000454,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:16.138Z",
+      "node_name": "analyze",
+      "prompt_tokens": 125,
+      "completion_tokens": 218,
+      "cost_yuan": 0.000561,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:18.015Z",
+      "node_name": "analyze",
+      "prompt_tokens": 96,
+      "completion_tokens": 260,
+      "cost_yuan": 0.000616,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:19.196Z",
+      "node_name": "analyze",
+      "prompt_tokens": 174,
+      "completion_tokens": 221,
+      "cost_yuan": 0.000616,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:20.912Z",
+      "node_name": "analyze",
+      "prompt_tokens": 324,
+      "completion_tokens": 254,
+      "cost_yuan": 0.000832,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:22.300Z",
+      "node_name": "analyze",
+      "prompt_tokens": 149,
+      "completion_tokens": 228,
+      "cost_yuan": 0.000605,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:23.607Z",
+      "node_name": "analyze",
+      "prompt_tokens": 168,
+      "completion_tokens": 241,
+      "cost_yuan": 0.00065,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:24.811Z",
+      "node_name": "analyze",
+      "prompt_tokens": 204,
+      "completion_tokens": 232,
+      "cost_yuan": 0.000668,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:26.297Z",
+      "node_name": "analyze",
+      "prompt_tokens": 89,
+      "completion_tokens": 230,
+      "cost_yuan": 0.000549,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:28.280Z",
+      "node_name": "analyze",
+      "prompt_tokens": 94,
+      "completion_tokens": 203,
+      "cost_yuan": 0.0005,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:29.718Z",
       "node_name": "analyze",
       "prompt_tokens": 92,
       "completion_tokens": 218,
@@ -736,104 +776,104 @@
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:01:18.427Z",
+      "timestamp": "2026-12-18T04:26:31.256Z",
       "node_name": "analyze",
       "prompt_tokens": 90,
-      "completion_tokens": 211,
-      "cost_yuan": 0.000512,
+      "completion_tokens": 229,
+      "cost_yuan": 0.000548,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:01:19.698Z",
+      "timestamp": "2026-12-18T04:26:32.598Z",
+      "node_name": "analyze",
+      "prompt_tokens": 138,
+      "completion_tokens": 204,
+      "cost_yuan": 0.000546,
+      "model": "deepseek-chat"
+    },
+    {
+      "timestamp": "2026-12-18T04:26:33.927Z",
       "node_name": "analyze",
       "prompt_tokens": 141,
-      "completion_tokens": 197,
-      "cost_yuan": 0.000535,
+      "completion_tokens": 206,
+      "cost_yuan": 0.000553,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:01:21.202Z",
+      "timestamp": "2026-12-18T04:26:35.420Z",
       "node_name": "analyze",
-      "prompt_tokens": 140,
-      "completion_tokens": 221,
-      "cost_yuan": 0.000582,
+      "prompt_tokens": 118,
+      "completion_tokens": 256,
+      "cost_yuan": 0.00063,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:01:22.685Z",
+      "timestamp": "2026-12-18T04:26:36.891Z",
       "node_name": "analyze",
-      "prompt_tokens": 122,
-      "completion_tokens": 227,
-      "cost_yuan": 0.000576,
+      "prompt_tokens": 119,
+      "completion_tokens": 214,
+      "cost_yuan": 0.000547,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:01:24.128Z",
-      "node_name": "analyze",
-      "prompt_tokens": 128,
-      "completion_tokens": 240,
-      "cost_yuan": 0.000608,
-      "model": "deepseek-chat"
-    },
-    {
-      "timestamp": "2026-12-17T05:01:26.391Z",
+      "timestamp": "2026-12-18T04:26:39.167Z",
       "node_name": "analyze",
       "prompt_tokens": 156,
-      "completion_tokens": 239,
-      "cost_yuan": 0.000634,
+      "completion_tokens": 256,
+      "cost_yuan": 0.000668,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:01:28.155Z",
+      "timestamp": "2026-12-18T04:26:40.562Z",
       "node_name": "analyze",
       "prompt_tokens": 107,
-      "completion_tokens": 163,
-      "cost_yuan": 0.000433,
+      "completion_tokens": 213,
+      "cost_yuan": 0.000533,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:01:33.701Z",
+      "timestamp": "2026-12-18T04:26:43.844Z",
       "node_name": "review",
-      "prompt_tokens": 1917,
-      "completion_tokens": 673,
-      "cost_yuan": 0.003263,
+      "prompt_tokens": 1891,
+      "completion_tokens": 682,
+      "cost_yuan": 0.003255,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:02:12.702Z",
+      "timestamp": "2026-12-18T04:27:07.698Z",
       "node_name": "revise",
-      "prompt_tokens": 45946,
+      "prompt_tokens": 48780,
       "completion_tokens": 8192,
-      "cost_yuan": 0.06233,
+      "cost_yuan": 0.065164,
       "model": "deepseek-chat"
     },
     {
-      "timestamp": "2026-12-17T05:02:17.614Z",
+      "timestamp": "2026-12-18T04:27:11.139Z",
       "node_name": "review",
-      "prompt_tokens": 1917,
-      "completion_tokens": 548,
-      "cost_yuan": 0.003013,
+      "prompt_tokens": 1891,
+      "completion_tokens": 682,
+      "cost_yuan": 0.003255,
       "model": "deepseek-chat"
     }
   ],
   "by_node": {
     "analyze": {
-      "call_count": 98,
-      "total_prompt_tokens": 12451,
-      "total_completion_tokens": 21234,
-      "total_cost_yuan": 0.05491899999999998
+      "call_count": 103,
+      "total_prompt_tokens": 14065,
+      "total_completion_tokens": 22410,
+      "total_cost_yuan": 0.058884999999999986
     },
     "review": {
       "call_count": 2,
-      "total_prompt_tokens": 3834,
-      "total_completion_tokens": 1221,
-      "total_cost_yuan": 0.006276
+      "total_prompt_tokens": 3782,
+      "total_completion_tokens": 1364,
+      "total_cost_yuan": 0.00651
     },
     "revise": {
       "call_count": 1,
-      "total_prompt_tokens": 45946,
+      "total_prompt_tokens": 48780,
       "total_completion_tokens": 8192,
-      "total_cost_yuan": 0.06233
+      "total_cost_yuan": 0.065164
     }
   }
 }
